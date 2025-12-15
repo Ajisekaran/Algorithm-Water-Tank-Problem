@@ -23,5 +23,5 @@ Total water is the sum of all water[i].
 2. Enter heights (comma separated)
 3. Click **Calculate**
 
-## Example
-Input:
+
+
