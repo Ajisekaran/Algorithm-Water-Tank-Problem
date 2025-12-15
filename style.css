@@ -1,0 +1,101 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    background: #f7f9fc;
+    color: #1f2937;
+    padding: 40px;
+}
+
+h2 {
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+p {
+    color: #6b7280;
+    margin-bottom: 12px;
+}
+
+input {
+    padding: 10px 12px;
+    width: 320px;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+    font-size: 14px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #2563eb;
+}
+
+button {
+    padding: 10px 16px;
+    margin-left: 8px;
+    border: none;
+    border-radius: 6px;
+    background: #2563eb;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+#result {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #111827;
+}
+
+#grid {
+    display: flex;
+    align-items: flex-end;
+    margin-top: 30px;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.column {
+    display: flex;
+    flex-direction: column;
+    margin-right: 6px;
+}
+
+.block {
+    width: 28px;
+    height: 28px;
+    border-radius: 4px;
+    margin-bottom: 3px;
+    animation: grow 0.4s ease forwards;
+}
+
+.wall {
+    background: linear-gradient(180deg, #facc15, #eab308);
+}
+
+.water {
+    background: linear-gradient(180deg, #60a5fa, #2563eb);
+}
+
+
+@keyframes grow {
+    from {
+        transform: scaleY(0);
+        opacity: 0;
+    }
+    to {
+        transform: scaleY(1);
+        opacity: 1;
+    }
+}
